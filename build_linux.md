@@ -13,3 +13,15 @@ cd game_monitor
 ./qt_make.sh
 ln -s build/GameMonitor ./GameMonitor
 ```
+
+### Ubuntu 12.04の場合
+
+ビルドする前にコンパイラは`gcc 4.8`が必要
+
+```shell
+add-apt-repository ppa:ubuntu-toolchain-r/test
+apt-get update
+apt-get install gcc-4.8 g++-4.8
+update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 20
+update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 20
+```
