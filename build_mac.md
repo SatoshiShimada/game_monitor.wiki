@@ -7,6 +7,14 @@ brew update
 brew install qt
 ```
 
+もしかしたらこうかも  
+動いたら編集してもらえると助かります
+
+```shell
+brew update -all
+brew install cartr/qt4/qt
+```
+
 ```shell
 git clone https://github.com/satoshishimada/game_monitor.git
 cd game_monitor
