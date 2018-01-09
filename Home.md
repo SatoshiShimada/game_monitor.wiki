@@ -1,13 +1,13 @@
 # Game Monitor
 
-## Usage
+## 使い方
 
-1. Build application
-2. Setting network configuration
-3. Execute application
-4. Wait packet from the robot
+1. ビルドする
+2. ネットワークの設定をする
+3. 起動する
+4. ロボットからパケットがくるのを待つ
 
-## How to build
+## ビルドのしかた
 
 [Windows](build_windows)  
 [Mac](build_mac)  
