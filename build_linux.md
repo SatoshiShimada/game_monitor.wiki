@@ -16,7 +16,7 @@ ln -s build/GameMonitor ./GameMonitor
 
 ### Ubuntu 12.04の場合
 
-ビルドする前にコンパイラは`gcc 4.8`が必要
+ビルドする前にコンパイラを`gcc 4.8`にする設定が必要
 
 ```shell
 add-apt-repository ppa:ubuntu-toolchain-r/test
